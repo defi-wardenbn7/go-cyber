@@ -7,12 +7,12 @@ let app = lotion({
     initialState:{ },
     logTendermint: true,
     keys: 'privkey1.json',
-    peers: ['192.168.0.102:30091']
+    peers: ['192.168.0.102:30091', '192.168.0.103:30094']
 })
 
 app.use(require('./core'));
 
 
-app.listen(3001).then(({GCI}) =>{
+app.listen(3000).then(({GCI}) =>{
     console.log(GCI);
 })
