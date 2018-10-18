@@ -40,7 +40,7 @@ print(f"Spring Rank calculated in {iterations} iterations")
 print("-----------------------------------------------")
 
 print("Storing results")
-initial_rank_file = open("../data/initial-rank", "w")
+initial_rank_file = open("../result/calculated-rank", "w")
 for node, node_rank in rank.items():
     initial_rank_file.write(f"{node} {node_rank}\r\n")
 initial_rank_file.close()
